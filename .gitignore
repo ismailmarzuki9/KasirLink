@@ -17,3 +17,11 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+/dist/
+*.exe
+*.zip
+*.rar
+
+.DS_Store
+Thumbs.db
